@@ -54,13 +54,20 @@ Repository Structure
 
 Mardan-Agricultural-Land-Use-GIS/
 │
+
 ├── README.md
+
 │
 ├── ArcGIS_Project/
+
 │   ├── Agricultural_Land_Use_2.aprx
+
 │   └── Agricultural_Land_Use_2.gdb.zip
+
 │
+
 └── Final_Map/
+
     └── Agricultural_Land_Use_Map.pdf
 
 The folder structure above represents the intended organization of project files.
