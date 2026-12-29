@@ -71,16 +71,14 @@ The first map shows two digitized parcels in the study area.
 
 ## Repository structure
 
-Intended layout of the project files:
-
 ```text
 Mardan-Agricultural-Land-Use-GIS/
-├── README.md
 ├── ArcGIS_Project/
 │   ├── Agricultural_Land_Use_2.aprx
 │   └── Agricultural_Land_Use_2.gdb.zip
-└── Final_Map/
-    └── Agricultural_Land_Use_Map.pdf
+├── Final_Map/
+│   └── Agricultural_Land_Use_Map.pdf
+└── README.md
 ```
 
 ## Scope and limitations
