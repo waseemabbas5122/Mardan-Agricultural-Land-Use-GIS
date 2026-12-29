@@ -67,7 +67,7 @@ It is an ongoing pilot, and a first step toward studying land suitability, crop 
 
 The first map shows two digitized parcels in the study area.
 
-**[View the final map (PDF)](Final_Map/Map.jpg)**
+**[View the final map.](Final_Map/Map.jpg)**
 
 ## Repository structure
 
