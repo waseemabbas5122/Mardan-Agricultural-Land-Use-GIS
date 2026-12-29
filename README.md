@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Software-ArcGIS%20Pro-blue?style=for-the-badge&logo=esri" alt="Software: ArcGIS Pro" />
   <img src="https://img.shields.io/badge/Field-GIS%20Mapping-green?style=for-the-badge" alt="Field: GIS Mapping" />
-  <img src="https://img.shields.io/badge/Status-Ongoing-orange?style=for-the-badge" alt="Status: Ongoing" />
+  <img src="https://img.shields.io/badge/Status-Completed-orange?style=for-the-badge" alt="Status: Completed" />
 </p>
 
 ## Contents
