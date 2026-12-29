@@ -77,7 +77,7 @@ Mardan-Agricultural-Land-Use-GIS/
 │   ├── Agricultural_Land_Use_2.aprx
 │   └── Agricultural_Land_Use_2.gdb.zip
 ├── Final_Map/
-│   └── Agricultural_Land_Use_Map.pdf
+│   └── Map.jpg
 └── README.md
 ```
 
