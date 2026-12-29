@@ -1,7 +1,7 @@
 Agricultural Land Use Mapping – Mardan, Pakistan
 
 <p align="center">
-  **Exploring Agricultural Landscapes Through GIS and Remote Sensing**
+  *Exploring Agricultural Landscapes Through GIS and Remote Sensing*
 </p><p align="center">
   <img src="https://img.shields.io/badge/Software-ArcGIS%20Pro-blue?style=for-the-badge&logo=esri" />
   <img src="https://img.shields.io/badge/Field-GIS%20Mapping-green?style=for-the-badge" />
@@ -57,7 +57,9 @@ Mardan-Agricultural-Land-Use-GIS/
 ├── README.md
 │
 ├── ArcGIS_Project/
+|
 │   ├── Agricultural_Land_Use_2.aprx
+|   |
 │   └── Agricultural_Land_Use_2.gdb.zip
 │
 └── Final_Map/
@@ -96,7 +98,7 @@ The current map does not represent all agricultural land in Mardan District and 
 
 About the Author
 
-I am an undergraduate student exploring the intersection of technology, geospatial science, agriculture, and data-driven research.
+I am an Agriculture graduate, with Post graduation in Climate Change, exploring the intersection of technology, geospatial science, agriculture, and data-driven research.
 
 I am particularly interested in GIS, remote sensing, climate change, agricultural applications, and the use of emerging technologies to address real-world challenges.
 
